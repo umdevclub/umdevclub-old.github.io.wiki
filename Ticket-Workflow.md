@@ -7,6 +7,7 @@ So you want a ticket eh? Well, here's how it works. So...
 You need to actually know what you are doing, or at least what you want to do first. So go ahead and pick something from the milestone you were assigned to OR pick something you really want to do (Just tell the project owners first to avoid mix up).
 
 Once you have your ticket you will do the following:
+
 1. Assign it to yourself by clicking the issue and clicking assign to me.
 2. Move the ticket from the project board from In Queue to In Development.
 3. Work on it. (See Development Process)
