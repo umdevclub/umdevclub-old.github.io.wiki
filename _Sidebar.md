@@ -1,5 +1,5 @@
 1. [Home](https://github.com/umdevclub/umdevclub.github.io/wiki)
 + [Definitions](https://github.com/umdevclub/umdevclub.github.io/wiki/Definitions)
-+ [Ticket Naming](https://github.com/umdevclub/umdevclub.github.io/wiki/Ticket-Naming)
++ [Creating an Issue](https://github.com/umdevclub/umdevclub.github.io/wiki/Ticket-Naming)
 + [Ticket Workflow](https://github.com/umdevclub/umdevclub.github.io/wiki/Ticket-Workflow)
 + [Development Process](https://github.com/umdevclub/umdevclub.github.io/wiki/Development-Process)
