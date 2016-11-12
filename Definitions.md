@@ -2,34 +2,42 @@
 
 Here are some useful terms you may need when communicating with each other:
 
-The Kanban:
+The __Kanban__: The boards under the Projects tab. They're used for tracking the status of various issues. Moving issues around is as easy as drag and drop. Make sure to only move stuff you're directly involved in, though.
 
-     - Product:
+     - Product: Most everything goes in here before anywhere else. Issues get tacked to this board for approval before
+       going off to development. 
 
-     - Design:
+     - Design: The board relating to visual design. In Queue is for design related tickets that are unassigned and 
+       haven't been started. In Progress is for tickets that are being worked on by one or more member(s) of the design 
+       team. Under Review is for tickets that are done but are awaiting approval. Approved is for designs that are 
+       approved. 
 
-     - Development:
+     - Development: The board relating to actual programming. In Queue is the same as ever. In Development is for issues 
+       that have someone actively programming them. Code Review is for issues that are finished being written but still 
+       need people to look over them for adherence to standards among other things. Staging is for issues that have passed
+       code review but are only merged onto the GitHub master branch, and therefore not on the actual website yet. In Prod
+       is for issues that are merged onto the master branch on the website's server and are on the actual website.
 
-Pull Request / Code Review (PR/CR):
+__Pull Request / Code Review (PR/CR)__: A request to merge your branch with another branch. Other users will look over the code you've written and point out various issues it has, and either decide to approve or not approve it. More information on this can be found on the [Development Process](https://github.com/umdevclub/umdevclub.github.io/wiki/Development-Process) page, specifically in part 5, 6 and 7.
 
-Standards:
+__Standards__: How we are going to write our code consistently across many files. Includes thing like naming conventions, whitespace usage, etc. Currently we have none.
 
-Issues:
+__Issues__: Issues are basically everything we want done regarding the website. For information about how to create an issue, click [here](https://github.com/umdevclub/umdevclub.github.io/wiki/Creating-An-Issue).
 
-Feature Request:
+__Feature Request__: 
 
-Bug:
+__Bug__: If something that we've written isn't working, it's called a bug.
 
-Design:
+__Design__: Refers to visual design of the website. 
 
-Question:
+__Question__: 
 
-Story / User Story:
+__Story / User Story__: A story that describes a kind of user for our product (in this case, the website) and what type of feature or thing or whatever that user wants the product to do.
 
-Task:
+__Task__:
 
-Technical Debt:
+__Technical Debt__: If you solve a problem with an easy to implement solution that isn't the best way to solve a problem, you've created Technical Debt.
 
-Milestone: 
+__Milestone__: 
 
-Block/Blocking/Blocker/is blocked by/etc:
+__Blocker__: If you can't do one thing because it requires some other thing to be done, then the other thing is a blocker. They're things that need to get done before other things can get done. Block can also be used as a verb to show relationships between issues. ie; #1 blocks #2, or #2 is blocked by #1.
