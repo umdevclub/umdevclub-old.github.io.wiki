@@ -3,10 +3,12 @@
 This wiki page will give you a basic understanding and flow of the development process we wish to implement for this project. If you have any questions, comments, or concerns please contact one of the project owners and we will do our best to address it for you.  
 
 ### Step 1:
-Pick up your ticket! Go to Projects -> Development and grab the top item in the queue that matches the following requirements. 
-Acceptable work items:
-Contain a user store - Basic "As X I want Y/To do Z/..."
-Contain detailed acceptance criteria - "For this ticket to pass you must cut an orange in half" ... Is a bad example. There are several ways you can approach this ticket that may not be intended. Accceptance criteria MUST detail the requirments for it to pass. -Orange cut if half vertically, Peel is still on, etc. etc.
+Pick up your ticket! Go to Projects -> Development and grab the top item in the queue that matches the following requirements.  
+
+Acceptable work items:  
+Contain a user store - Basic "As X I want Y/To do Z/..."  
+
+Contain detailed acceptance criteria - "For this ticket to pass you must cut an orange in half" ... Is a bad example. There are several ways you can approach this ticket that may not be intended. "Orange cut in half vertically, peel is still on, used a knife, etc. etc..."
 
 If the top ticket does not meet those basic requirements contact a PM and move on the the next item.  
 
