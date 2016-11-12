@@ -41,3 +41,7 @@ __Technical Debt__: If you solve a problem with an easy to implement solution th
 __Milestone__: 
 
 __Blocker__: If you can't do one thing because it requires some other thing to be done, then the other thing is a blocker. They're things that need to get done before other things can get done. Block can also be used as a verb to show relationships between issues. ie; #1 blocks #2, or #2 is blocked by #1.
+
+__Project Manager (PM)__: Heads up the whole thing. Does the merges after approvals and a bunch of other stuff. For this project it's Kenny Hong, Ryan Reid and Alex Mark.
+
+__Test Driven Development (TDD)__: A method of developing programs wherein before writing your program, you write tests, based on the requirements that have been laid out, for your functions and other snippets to pass and then program in such a direction that those tests are passed. 
