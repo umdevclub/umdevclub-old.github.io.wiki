@@ -24,21 +24,17 @@ __Standards__: How we are going to write our code consistently across many files
 
 __Issues__: Issues are basically everything we want done regarding the website. For information about how to create an issue, click [here](https://github.com/umdevclub/umdevclub.github.io/wiki/Creating-An-Issue).
 
-__Feature Request__: 
+__Feature Request__: When you tell someone to make a program do something it doesn't already do, that's most likely going to be a feature request, unless it's a bug.
 
-__Bug__: If something that we've written isn't working, it's called a bug.
+__Bug__: Some feature you've implemented isn't working the way you want it to, then it's probably a bug.
 
 __Design__: Refers to visual design of the website. 
 
-__Question__: 
-
 __Story / User Story__: A story that describes a kind of user for our product (in this case, the website) and what type of feature or thing or whatever that user wants the product to do.
-
-__Task__:
 
 __Technical Debt__: If you solve a problem with an easy to implement solution that isn't the best way to solve a problem, you've created Technical Debt.
 
-__Milestone__: 
+__Milestone__: Milestones are used to group issues that must be completed to finish some larger task, usually described by the name of the milestone.
 
 __Blocker__: If you can't do one thing because it requires some other thing to be done, then the other thing is a blocker. They're things that need to get done before other things can get done. Block can also be used as a verb to show relationships between issues. ie; #1 blocks #2, or #2 is blocked by #1.
 
